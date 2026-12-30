@@ -7,12 +7,10 @@ press one button and you get an `.exe`, a real `setup.exe`, a portable zip, a gi
 ## install
 
 ```
-pip install git+https://github.com/HanaHamamato/shipmyapp
-```
-Or:
-```
 pip install shipmyapp
 ```
+
+needs python 3.11 or newer.
 
 needs python 3.11 or newer.
 
