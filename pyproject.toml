@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shipmyapp"
+version = "1.0.0"
+description = "turn your python project into an app people can install"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Hana Hamamato" }]
+requires-python = ">=3.11"
+dependencies = ["pillow>=10.1", "qrcode"]
+keywords = ["pyinstaller", "installer", "release", "windows"]
+
+[project.urls]
+Homepage = "https://github.com/HanaHamamato/shipmyapp"
+
+[project.scripts]
+shipmyapp = "shipmyapp.cli:main"
+
+[tool.setuptools]
+packages = ["shipmyapp"]
